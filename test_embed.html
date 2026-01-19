@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FidBus Widget Local Test</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #4338ca;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>FidBus Client Site</h1>
+        <p>This is a dummy website to demonstrate the <strong>FidBus Support Widget</strong>.</p>
+        <p>The widget should appear in the bottom-right corner of this page.</p>
+        <p>It is being loaded from your local development server at <code>http://localhost:5173</code>.</p>
+    </div>
+
+    <!-- FidBus Live Chat -->
+    <script>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "http://localhost:5173/embed.js";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'fidbus-sdk'));
+    </script>
+
+</body>
+
+</html>
